@@ -9,16 +9,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fffa76a6-47c4-4dd5-b99f-7a77a99fc18d" name="Changes" comment="Minor bugfix">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/KMPSearchManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/KMPVariant.java" afterDir="false" />
+    <list default="true" id="fffa76a6-47c4-4dd5-b99f-7a77a99fc18d" name="Changes" comment="Moved from Trie tree to KMP">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/GsonCompiler.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/AirportsSearch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/AirportsSearch.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/logic/DataReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/DataReader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/logic/InputReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/InputReader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/logic/SearchManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/logic/TrieNode.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/logic/TrieThird.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/file.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/file.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -50,7 +45,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "project.structure.last.edited": "Artifacts",
+    "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.lookFeel"
@@ -113,7 +108,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744612680893</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Moved from Trie tree to KMP">
+      <created>1744616128072</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1744616128072</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -130,6 +132,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Version 1.0" />
     <MESSAGE value="Minor bugfix" />
-    <option name="LAST_COMMIT_MESSAGE" value="Minor bugfix" />
+    <MESSAGE value="Moved from Trie tree to KMP" />
+    <option name="LAST_COMMIT_MESSAGE" value="Moved from Trie tree to KMP" />
   </component>
 </project>

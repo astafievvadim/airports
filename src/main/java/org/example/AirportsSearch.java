@@ -16,7 +16,7 @@ public class AirportsSearch {
         List<String> list = null;
 
         DataReader dataReader = null;
-        JsonCompiler jsn = null;
+        GsonCompiler jsn = null;
         InputReader inputReader = null;
         KMPSearchManager searchManager = null;
 
@@ -39,7 +39,7 @@ public class AirportsSearch {
             }
         }
 
-        // testing:
+        //testing:
         //data = "src/main/resources/airports.csv";
         //input = "src/main/resources/file.txt";
         //indexedColumnId = 2;
@@ -48,7 +48,7 @@ public class AirportsSearch {
 
         if (data != null && input != null && output != null) {
             dataReader = new DataReader(data);
-            jsn = new JsonCompiler(output);
+            jsn = new GsonCompiler(output);
             inputReader = new InputReader(input);
 
             map = dataReader.alternativeRead(indexedColumnId);
@@ -65,7 +65,5 @@ public class AirportsSearch {
         res.setInitTime(initTime);
 
         jsn.createAFile(res);
-
-        System.out.println(res);
     }
 }
