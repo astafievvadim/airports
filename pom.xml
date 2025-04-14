@@ -20,7 +20,7 @@
                         <configuration>
                             <classifier>spring-boot</classifier>
                             <mainClass>
-                                com.baeldung.executable.ExecutableMavenJar
+                                org.example.AirportsSearch
                             </mainClass>
                         </configuration>
                     </execution>
@@ -28,7 +28,6 @@
             </plugin>
         </plugins>
     </build>
-
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
