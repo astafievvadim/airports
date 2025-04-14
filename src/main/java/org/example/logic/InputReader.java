@@ -22,6 +22,7 @@ public class InputReader {
         BufferedReader br = new BufferedReader(new FileReader(file));
 
         String line;
+
         while ((line = br.readLine()) != null) {
             list.add(line);
         }

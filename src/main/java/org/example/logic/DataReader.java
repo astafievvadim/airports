@@ -29,40 +29,19 @@ public class DataReader {
         }
         return temp;
     }
-
-    public Map<Integer,String> read(int column){
-
-        Map<Integer,String> temp = new HashMap<>();
-
-        try (BufferedReader br = new BufferedReader(new FileReader(pathToFile))) {
-            String line;
-            while ((line = br.readLine()) != null) {
-                String[] values = parseCsvLine(line);
-                if (values.length >= 2 && !values[column].isEmpty()) {
-                    temp.put(Integer.parseInt(values[0]),values[column]);
-                }
-
-            }
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-        return temp;
-    }
-
     private static String[] parseCsvLine(String line) {
         StringBuilder sb = new StringBuilder();
         boolean insideQuotes = false;
         for (char c : line.toCharArray()) {
             if (c == '"') {
-                insideQuotes = !insideQuotes; // Toggle quotes state
+                insideQuotes = !insideQuotes;
             }
             if (c == ',' && !insideQuotes) {
-                sb.append('\n'); // Replace comma with newline for splitting
+                sb.append('\n');
             } else {
-                sb.append(c); // Append the current character
+                sb.append(c);
             }
         }
-        // Split by newlines and trim whitespace
         return sb.toString().split("\n");
     }
 }
