@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="kUtap Airports:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/kUtap_Airports_jar</output-path>
+    <root id="archive" name="kUtapAirports.jar">
+      <element id="module-output" name="kUtap Airports" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/json/json/20240303/json-20240303.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
