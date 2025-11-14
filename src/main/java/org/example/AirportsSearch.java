@@ -18,7 +18,7 @@ public class AirportsSearch {
         DataReader dataReader = null;
         JsonCompiler jsn = null;
         InputReader inputReader = null;
-        SearchManager searchManager = null;
+        KMPSearchManager searchManager = null;
 
         int indexedColumnId = 1;
 
@@ -39,13 +39,11 @@ public class AirportsSearch {
             }
         }
 
-        /* testing:
-        data = "src/main/resources/airports.csv";
-        input = "src/main/resources/file.txt";
-        indexedColumnId = 2;
-        output = "src/main/resources/smth.json";
-        */
-
+        // testing:
+        //data = "src/main/resources/airports.csv";
+        //input = "src/main/resources/file.txt";
+        //indexedColumnId = 2;
+        //output = "src/main/resources/smth.json";
 
 
         if (data != null && input != null && output != null) {
@@ -56,14 +54,13 @@ public class AirportsSearch {
             map = dataReader.alternativeRead(indexedColumnId);
             list = inputReader.readInput();
 
-            searchManager = new SearchManager(map,list);
+            searchManager = new KMPSearchManager(map,list);
         }
         else{
             return;
         }
 
-
-        initTime = System.currentTimeMillis();
+        initTime = System.currentTimeMillis() ;
         Result res = searchManager.commitSearch();
         res.setInitTime(initTime);
 

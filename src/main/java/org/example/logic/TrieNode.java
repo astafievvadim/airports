@@ -6,24 +6,17 @@ import java.util.List;
 import java.util.Map;
 
 public class TrieNode {
-
-    Map<Character, TrieNode> children = new HashMap<Character, TrieNode>();
-    TrieNode parent;
-    char character;
+    TrieNode[] children = new TrieNode[9000];
     boolean isWord;
-    List<Integer> ids = new ArrayList<>();
+    int[] ids = new int[4]; // dynamic array
+    int idCount = 0;
 
-    public TrieNode(){
-        children = new HashMap<Character, TrieNode>();
-        isWord = false;
+    void addId(int id) {
+        if (idCount == ids.length) {
+            int[] newIds = new int[ids.length * 2];
+            System.arraycopy(ids, 0, newIds, 0, ids.length);
+            ids = newIds;
+        }
+        ids[idCount++] = id;
     }
-
-    public Map<Character, TrieNode> getChildren() {
-        return children;
-    }
-
-    public TrieNode(char character){
-        this.character = character;
-    }
-
 }

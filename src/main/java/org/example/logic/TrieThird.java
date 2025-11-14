@@ -5,59 +5,77 @@ import java.util.List;
 
 public class TrieThird {
 
-    TrieNode root = new TrieNode(' ');
 
-    public TrieThird(){
 
-    }
+    private final TrieNode root = new TrieNode();
 
     public void newInsert(String word, int id) {
-
-        String withoutQuotes = word. replaceAll("\"", "");
         TrieNode node = root;
+        char[] chars = stripQuotes(word);
 
-        char[] chars = withoutQuotes.toCharArray();
-
-            for(int i = 0; i < chars.length; i++){
-            if(!node.children.containsKey(chars[i])){
-                node.children.put(chars[i], new TrieNode(chars[i]));
+        for (char c : chars) {
+            if (node.children[c] == null) {
+                node.children[c] = new TrieNode();
             }
-            node = node.children.get(chars[i]);
+            node = node.children[c];
         }
+
         node.isWord = true;
-        node.ids.add(id);
+        node.addId(id);
     }
 
-
-    public SearchResult getAllResults(String prefix){
-
+    public SearchResult getAllResults(String prefix) {
         List<Integer> list = new ArrayList<>();
         SearchResult sr = new SearchResult();
         sr.setSearch(prefix);
+
         TrieNode node = root;
-        long temp = System.nanoTime() / 1000000;
+        long temp = System.nanoTime() / 1_000_000;
 
         for (char ch : prefix.toCharArray()) {
-            if (node.children.containsKey(ch))
-                node = node.children.get(ch);
-            else
+            if (node.children[ch] == null) {
+                sr.setTime(System.nanoTime() / 1_000_000 - temp);
+                sr.setResult(list);
                 return sr;
+            }
+            node = node.children[ch];
         }
 
-        additional(node, list,prefix);
-
-        sr.setTime(System.nanoTime() / 1000000 - temp);
-
+        collectIds(node, list);
+        sr.setTime(System.nanoTime() / 1_000_000 - temp);
         sr.setResult(list);
         return sr;
     }
 
-    private void additional(TrieNode node, List<Integer> list, String prefix){
-
-        if(node.isWord){
-            list.addAll(node.ids);
+    private void collectIds(TrieNode node, List<Integer> list) {
+        if (node.isWord) {
+            for (int i = 0; i < node.idCount; i++) {
+                list.add(node.ids[i]);
+            }
         }
-        for (Character ch : node.children.keySet())
-            additional(node.children.get(ch), list, (prefix + node.character));
+
+        for (int i = 0; i < node.children.length; i++) {
+            TrieNode child = node.children[i];
+            if (child != null) {
+                collectIds(child, list);
+            }
+        }
+    }
+
+    private char[] stripQuotes(String word) {
+        int len = word.length();
+        char[] temp = new char[len];
+        int j = 0;
+
+        for (int i = 0; i < len; i++) {
+            char c = word.charAt(i);
+            if (c != '"') {
+                temp[j++] = c;
+            }
+        }
+
+        char[] result = new char[j];
+        System.arraycopy(temp, 0, result, 0, j);
+        return result;
     }
 }
