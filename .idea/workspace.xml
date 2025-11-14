@@ -9,12 +9,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fffa76a6-47c4-4dd5-b99f-7a77a99fc18d" name="Changes" comment="Moved from Trie tree to KMP">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/logic/GsonCompiler.java" afterDir="false" />
+    <list default="true" id="fffa76a6-47c4-4dd5-b99f-7a77a99fc18d" name="Changes" comment="Minor fixes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/AirportsSearch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/AirportsSearch.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/file.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/file.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -115,7 +112,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744616128072</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Minor fixes">
+      <created>1744618210196</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1744618210196</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -133,6 +137,7 @@
     <MESSAGE value="Version 1.0" />
     <MESSAGE value="Minor bugfix" />
     <MESSAGE value="Moved from Trie tree to KMP" />
-    <option name="LAST_COMMIT_MESSAGE" value="Moved from Trie tree to KMP" />
+    <MESSAGE value="Minor fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Minor fixes" />
   </component>
 </project>

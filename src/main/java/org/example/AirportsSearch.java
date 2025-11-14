@@ -40,10 +40,10 @@ public class AirportsSearch {
         }
 
         //testing:
-        //data = "src/main/resources/airports.csv";
-        //input = "src/main/resources/file.txt";
-        //indexedColumnId = 2;
-        //output = "src/main/resources/smth.json";
+        data = "src/main/resources/airports.csv";
+        input = "src/main/resources/file.txt";
+        indexedColumnId = 2;
+        output = "src/main/resources/smth.txt";
 
 
         if (data != null && input != null && output != null) {
